@@ -82,6 +82,7 @@ philosophy: Understanding deeply, step by step — not just copying code
 - ☁️ **AWS hands-on** — launched and terminated an EC2 instance in `ap-south-1` (Mumbai) and documented it as a 15-page guide
 - 📝 **Building in public** — sharing project learnings on LinkedIn and GitHub
 - 🎓 **DataMites** — completed Data Science; 5 projects in progress
+- 🤖 **Google Skills (Google Cloud)** — 22 Generative AI / AI badges (Feb 2026), incl. Introduction to Generative AI, LLMs, Prompt Design, Responsible AI — [proof](https://www.skills.google/public_profiles/0781f176-53a3-4590-ab05-2ed2f88d7047/badges/21965493)
 
 ---
 
