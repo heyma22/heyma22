@@ -2,7 +2,7 @@
 
 # Hi, I'm Hemashree M 👋
 
-### ECE Student | Aspiring AI/ML & Cloud Engineer | Python • SQL • Machine Learning • AWS
+### Machine Learning | Python • SQL • XGBoost | AWS Cloud | Open to ML Internships in Chennai
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=7B1E3B&center=true&vCenter=true&multiline=true&repeat=true&width=850&height=100&lines=Building+projects%2C+step+by+step;Learning+in+public+%F0%9F%8C%B1;Data+Science+%7C+Machine+Learning+%7C+AWS+Cloud;Understanding+deeply%2C+not+just+copying+code" alt="Typing SVG" />
 
